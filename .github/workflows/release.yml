@@ -63,6 +63,9 @@ jobs:
             release/*.deb
             release/*.exe
           if-no-files-found: error
+          retention-days: 3
+          compression-level: 0
+          include-hidden-files: false
 
   publish:
     name: Publish GitHub release
